@@ -1,0 +1,16 @@
+{
+  "sdk": "0.5.1",
+  "abi": "note-app-4",
+  "package_format": "zxa-v1",
+  "esp_idf": "5.5.6",
+  "xtensa_gcc": "esp-14.2.0_20260121",
+  "elf_loader": "2.1.0",
+  "elf_loader_archive_sha256": "525a778528a2c962807b38e9c6ca5631de5e717a07f786a2040971b1e8dfff06",
+  "emsdk": "4.0.15",
+  "lvgl_sample": "9.6.0",
+  "esp_rust": "1.94.0.2",
+  "python_tested": "3.10.12",
+  "node_tested": "24.19.0",
+  "node_minimum": "20",
+  "pillow_icon_conversion_tested": "12.3.0"
+}

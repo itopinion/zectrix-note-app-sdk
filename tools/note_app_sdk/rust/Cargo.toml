@@ -1,0 +1,8 @@
+[package]
+name = "note-app-sdk"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[target.'cfg(target_arch = "wasm32")'.dependencies]
+dlmalloc = "=0.2.11"

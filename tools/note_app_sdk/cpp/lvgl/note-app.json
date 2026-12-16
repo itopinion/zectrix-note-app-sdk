@@ -1,0 +1,10 @@
+{
+  "source_dirs": ["src", "@lvgl/src"],
+  "include_dirs": ["config", "@lvgl/include", "@lvgl"],
+  "defines": ["LV_CONF_INCLUDE_SIMPLE", "LV_KCONFIG_IGNORE"],
+  "dependencies": {
+    "lvgl": "vendor/lvgl"
+  },
+  "heap_bytes": 131072,
+  "wasm_stack_bytes": 32768
+}
